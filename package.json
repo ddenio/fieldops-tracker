@@ -1,0 +1,24 @@
+{
+  "name": "fieldops-tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ddenio/fieldops-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ddenio/fieldops-tracker/issues"
+  },
+  "homepage": "https://github.com/ddenio/fieldops-tracker#readme"
+}
