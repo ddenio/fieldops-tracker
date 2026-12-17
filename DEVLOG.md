@@ -15,3 +15,10 @@ started it, temporarily set `pg_hba.conf` to `trust` to reset the password, then
 sha-256`.
 **Stuck on / questions:** Should I have the Postgres service automatically start on Windows start up or manually start it each time I work on the Project?
 **Next:** Complete SQLBolt lessons 1-12 (#3)
+
+**Ticket:** #3 Complete SQLBolt lessons 1-12
+**Built:** Completed SQLBolt lessons 1-5.
+**Learned:** Learned the basics of SQL queries; this included SELECT and FROM to pull from specific tables and columns; then filtering results
+with WHERE, ordering results with ORDER BY, and finally limiting and offsetting results with LIMIT and OFFSET.
+**Stuck on / questions:** Learned pulling from one Table, how do I use queries to pull from Multiple Tables in a database?
+**Next:** Complete SQLBolt lessons 6-12 (#3)
